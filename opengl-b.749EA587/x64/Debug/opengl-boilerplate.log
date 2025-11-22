@@ -1,0 +1,6 @@
+﻿  JSONLoader.cpp
+C:\Users\EslieM\Downloads\ملفات\hello-tetrahedron\JSONLoader.cpp(19,5): error C4996: 'sscanf': This function or variable may be unsafe. Consider using sscanf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+C:\Users\EslieM\Downloads\ملفات\hello-tetrahedron\JSONLoader.cpp(26,5): error C4996: 'sscanf': This function or variable may be unsafe. Consider using sscanf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  Object3D.cpp
+C:\Users\EslieM\Downloads\ملفات\hello-tetrahedron\Object3D.cpp(94,21): warning C4834: discarding return value of function with [[nodiscard]] attribute
+  Generating Code...
